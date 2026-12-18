@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+	<name>جانمایی پیشنهادی سیستم خورشیدی هیبریدی - مجتمع فرهنگیان قزوین</name>
+	<open>1</open>
+	
+	<!-- Styles -->
+	<Style id="building">
+		<LineStyle><color>ff0000ff</color><width>2</width></LineStyle>
+		<PolyStyle><color>40ff0000</color><fill>1</fill></PolyStyle>
+	</Style>
+	<Style id="roof">
+		<LineStyle><color>ff00aa00</color><width>2</width></LineStyle>
+		<PolyStyle><color>4000aa00</color><fill>1</fill></PolyStyle>
+	</Style>
+	<Style id="pv_array">
+		<LineStyle><color>ff00ffff</color><width>2</width></LineStyle>
+		<PolyStyle><color>8000ffff</color><fill>1</fill></PolyStyle>
+	</Style>
+	
+	<!-- Main Building Outline -->
+	<Placemark>
+		<name>محدوده اصلی ساختمان (مجتمع فرهنگیان)</name>
+		<styleUrl>#building</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.01798034310123,36.28620549740161,0
+						50.01793899154045,36.28609825805921,0
+						50.01809124317829,36.28605818500825,0
+						50.01801121248027,36.28585063604445,0
+						50.01808057480503,36.28583284687001,0
+						50.01806994623776,36.28580393920072,0
+						50.01822696279054,36.28576436210163,0
+						50.01823788145839,36.28579229695516,0
+						50.01835619005489,36.28575885570887,0
+						50.01834555287505,36.28573267165217,0
+						50.018571573885,36.28567529242977,0
+						50.0186483776809,36.28587211014444,0
+						50.01852376315307,36.28590352036372,0
+						50.01850340524817,36.28585125543152,0
+						50.01818717964928,36.28593390508316,0
+						50.01825323352611,36.28610428187138,0
+						50.0182740622906,36.28615800662007,0
+						50.01819589923682,36.28617770808654,0
+						50.01818705491052,36.286154869049,0
+						50.01798034310123,36.28620549740161,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<!-- Original Top Roofs -->
+	<Placemark>
+		<name>سقف شماره ۱ (مساحت تقریبی ۶۳٫۵ م²)</name>
+		<styleUrl>#roof</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.01807456123247,36.28580791405372,0
+						50.01817809502916,36.28577887941572,0
+						50.01820156789891,36.28583468489357,0
+						50.01809530607769,36.28586146883064,0
+						50.01807456123247,36.28580791405372,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<Placemark>
+		<name>سقف شماره ۲ (مساحت تقریبی ۶۳٫۵ م²)</name>
+		<styleUrl>#roof</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.01841637004674,36.28577760243216,0
+						50.01839449419133,36.28572139613086,0
+						50.01849740355615,36.28569545689031,0
+						50.01851930967563,36.2857516555788,0
+						50.01841637004674,36.28577760243216,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<Placemark>
+		<name>سقف شماره ۳ (مساحت تقریبی ۵۰٫۸ م²)</name>
+		<styleUrl>#roof</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.01806772765263,36.28613123646436,0
+						50.01816726011614,36.28610614876481,0
+						50.01818343177899,36.28615350204163,0
+						50.01808535446128,36.28617822296984,0
+						50.01806772765263,36.28613123646436,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<!-- Proposed PV Arrays -->
+	<Placemark>
+		<name>آرایه خورشیدی ۱ پیشنهادی (~۱۵ kWp)</name>
+		<styleUrl>#pv_array</styleUrl>
+		<description>جانمایی پیشنهادی پنل روی سقف ۱ - ظرفیت تقریبی ۱۵ کیلووات پیک</description>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.018085,36.285815,0
+						50.018165,36.285792,0
+						50.018185,36.285825,0
+						50.018105,36.285848,0
+						50.018085,36.285815,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<Placemark>
+		<name>آرایه خورشیدی ۲ پیشنهادی (~۱۵ kWp)</name>
+		<styleUrl>#pv_array</styleUrl>
+		<description>جانمایی پیشنهادی پنل روی سقف ۲ - ظرفیت تقریبی ۱۵ کیلووات پیک</description>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.018425,36.285765,0
+						50.018405,36.285735,0
+						50.018485,36.285715,0
+						50.018505,36.285745,0
+						50.018425,36.285765,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<Placemark>
+		<name>آرایه خورشیدی ۳ پیشنهادی (~۱۲ kWp)</name>
+		<styleUrl>#pv_array</styleUrl>
+		<description>جانمایی پیشنهادی پنل روی سقف ۳ - ظرفیت تقریبی ۱۲ کیلووات پیک</description>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						50.018080,36.286140,0
+						50.018155,36.286120,0
+						50.018170,36.286145,0
+						50.018095,36.286165,0
+						50.018080,36.286140,0
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	
+	<Placemark>
+		<name>توضیحات جانمایی</name>
+		<description>مجموع ظرفیت روی سه سقف مشخص‌شده: حدود ۴۲ کیلووات پیک. برای رسیدن به هدف ۶۰ کیلووات پیک، نیاز به استفاده از سایر سطوح مناسب سقف اصلی (با تأیید سازه و تحلیل سایه) می‌باشد. زاویه پیشنهادی: ۳۰–۳۳ درجه رو به جنوب.</description>
+		<Point>
+			<coordinates>50.0183,36.28595,0</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>
